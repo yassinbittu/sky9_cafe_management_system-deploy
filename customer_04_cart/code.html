@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart — SKY9 Cafe &amp; Bistro</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#382018',
+        'on-primary': '#FFF9F0',
+        'dark-chocolate': '#24140F',
+        'on-dark-chocolate': '#FFF9F0',
+        'secondary-brown': '#583024',
+        'on-secondary-brown': '#FFF9F0',
+        'copper': '#A95027',
+        'on-copper': '#FFF9F0',
+        'metallic-copper': '#C87842',
+        'on-metallic-copper': '#24140F',
+        'warm-gold': '#D99555',
+        'on-warm-gold': '#24140F',
+        'light-gold': '#E8B77E',
+        'on-light-gold': '#24140F',
+        'cream': '#F5E9D7',
+        'on-cream': '#24140F',
+        'ivory': '#FFF9F0',
+        'on-ivory': '#24140F',
+        'surface': '#F5E9D7',
+        'on-surface': '#24140F',
+        'surface-card': '#FFF9F0',
+        'on-surface-card': '#24140F',
+        'surface-muted': '#EDE1CF',
+        'on-surface-muted': '#504441',
+        'outline': '#827470',
+        'outline-subtle': '#D0C5B4',
+        'success': '#278653',
+        'on-success': '#FFFEFB',
+        'pending': '#D99B36',
+        'on-pending': '#24140F',
+        'error': '#C84A3A',
+        'on-error': '#FFFBF4',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Bodoni"', 'sans-serif'],
+        'headline': ['"Libre Bodoni"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@600;700&amp;family=Manrope:wght@400;500;600;700&amp;family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex justify-center" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="w-full max-w-[390px] min-h-[884px] bg-cream flex flex-col justify-between border-x border-outline-subtle" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div>
+      <!-- Top Bar -->
+      <header class="px-4 py-3.5 bg-ivory border-b border-outline-subtle flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <a href="../customer-02-menu-home/MenuHome.html" aria-label="Back to menu" class="w-9 h-9 rounded-full bg-surface-muted border border-outline-subtle flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-title-md">arrow_back</span>
+          </a>
+          <h1 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Your Table Cart</h1>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-surface-muted border border-copper/40 font-mono text-mono-md text-primary" data-design-text-token="mono-md">TABLE 05</span>
+      </header>
+
+      <!-- Cart Items -->
+      <main class="px-4 py-5 flex flex-col gap-3.5">
+
+        <!-- Item 1 -->
+        <article class="p-3.5 rounded-lg bg-ivory border border-outline-subtle flex gap-3 shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOWK92Ro9Bh9D763vKoo6IJPLBRf8kShZ-kg1m-pf4v8uIj5zh3eGolimG8nVUDEdIFsD8OLqV-Aakjh65tK5vkjyheZ9_d7v-yRnobDFYmm7ScMo_tU4p-zvB2HPLdCF-h1qaTZtYvDux3f_mbeGiVEu_mmstd6968KZHsnF_AV53GxsTi2nKm2fVcoFboYFq3DGKy7ci-a59fI61LmPvGtnQjITj79nuQuTaauH3ogMAUM0nAutHdLxND1J2" alt="Wood-Fired Margherita Pizza" class="w-20 h-20 rounded object-cover shrink-0">
+          <div class="flex-1 flex flex-col justify-between">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">Margherita Pizza</h2>
+                <p class="font-body text-body-sm text-copper" data-design-text-token="body-sm">Note: Less spicy</p>
+              </div>
+              <button type="button" aria-label="Remove item" class="text-on-surface-muted hover:text-error">
+                <span class="material-symbols-outlined text-title-md">delete</span>
+              </button>
+            </div>
+            <div class="flex items-center justify-between pt-2">
+              <span class="font-mono text-body-md text-copper tabular-nums" data-design-text-token="body-md">₹420</span>
+              <div class="flex items-center gap-2.5 bg-surface-muted px-2 py-1 rounded border border-outline-subtle">
+                <button type="button" aria-label="Decrease" class="text-primary"><span class="material-symbols-outlined text-body-md">remove</span></button>
+                <span class="font-mono text-body-sm text-primary tabular-nums">1</span>
+                <button type="button" aria-label="Increase" class="text-primary"><span class="material-symbols-outlined text-body-md">add</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="p-3.5 rounded-lg bg-ivory border border-outline-subtle flex gap-3 shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdKy5UlQORqQJ6r51bNyoXKHJYFRTX1FkbS3FwrbdIeNNxsXvdLeMuMjDX2JN8vj3jbHV9dfwGIYKRhGdFirzQijWPjS8R_AA9y9y3IhJYeuvh3njJ6LwppmkZvKk3oASw07Kd1mPe2KYXbMC6I1nMQWLxoP5nJH-lhIpAuakCzy2R0mO_WBhqVso-zlcbEPqtIDsGquW79WIVDrcBQjYGl08FL-G27WsWybicm4wuHsDcs8PE2D2oDcWEJg" alt="Creamy Alfredo Pasta" class="w-20 h-20 rounded object-cover shrink-0">
+          <div class="flex-1 flex flex-col justify-between">
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">Creamy Alfredo Pasta</h2>
+              <button type="button" aria-label="Remove item" class="text-on-surface-muted hover:text-error">
+                <span class="material-symbols-outlined text-title-md">delete</span>
+              </button>
+            </div>
+            <div class="flex items-center justify-between pt-2">
+              <span class="font-mono text-body-md text-copper tabular-nums" data-design-text-token="body-md">₹380</span>
+              <div class="flex items-center gap-2.5 bg-surface-muted px-2 py-1 rounded border border-outline-subtle">
+                <button type="button" aria-label="Decrease" class="text-primary"><span class="material-symbols-outlined text-body-md">remove</span></button>
+                <span class="font-mono text-body-sm text-primary tabular-nums">1</span>
+                <button type="button" aria-label="Increase" class="text-primary"><span class="material-symbols-outlined text-body-md">add</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="p-3.5 rounded-lg bg-ivory border border-outline-subtle flex gap-3 shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLHzls5LtgbPd-t9838j6dj4ZFWHVA-z-O14Huq8t_VqNCfl2s9ss87Oj0hP3MkhoQk8yECbQi8G2yMbZpqnI8Ixhl62E2LuJ3PzJsoQjY5ZHV5kxaz7fOXCcD_NyTbouUc9ufdlimEi2q0i2Q7b8WPkns-ZFTMwbaB-C0IU-RxzBUqPGlZItb-VDKsuDucQZO-JsHLCMSGS2CMZGj64dh_1YiJZ5acxfhZ44TQIQy8N-4Zc-I_b9j8Tk" alt="Classic Cold Coffee" class="w-20 h-20 rounded object-cover shrink-0">
+          <div class="flex-1 flex flex-col justify-between">
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">Classic Cold Coffee</h2>
+              <button type="button" aria-label="Remove item" class="text-on-surface-muted hover:text-error">
+                <span class="material-symbols-outlined text-title-md">delete</span>
+              </button>
+            </div>
+            <div class="flex items-center justify-between pt-2">
+              <span class="font-mono text-body-md text-copper tabular-nums" data-design-text-token="body-md">₹220</span>
+              <div class="flex items-center gap-2.5 bg-surface-muted px-2 py-1 rounded border border-outline-subtle">
+                <button type="button" aria-label="Decrease" class="text-primary"><span class="material-symbols-outlined text-body-md">remove</span></button>
+                <span class="font-mono text-body-sm text-primary tabular-nums">1</span>
+                <button type="button" aria-label="Increase" class="text-primary"><span class="material-symbols-outlined text-body-md">add</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="p-3.5 rounded-lg bg-ivory border border-outline-subtle flex gap-3 shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWpacrYuxijx-0_FuSdFJMISe0V0gJ-JVh_FvcHdVTTDBlPJZzZsDsc88c0vUHgyi7NALUvX_fpzkMvxqCz5JORyJcmRpUaE3gidSuYPREGlECm3ZRv_3GeHeB9p6go4ZdF10KLZQ2Z7C1hmr8KeZxHEfPm8Smk4DrwcgqZlFLtVA2YFBYOnDUBd6mQtN3TazC8s6HnBvqxZAX_KpOphmtnECE-q9LBwqxiHXf-EHuBWGJ0aZzYTFsJXJ5mDneWRg" alt="Warm Chocolate Brownie" class="w-20 h-20 rounded object-cover shrink-0">
+          <div class="flex-1 flex flex-col justify-between">
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">Chocolate Brownie</h2>
+              <button type="button" aria-label="Remove item" class="text-on-surface-muted hover:text-error">
+                <span class="material-symbols-outlined text-title-md">delete</span>
+              </button>
+            </div>
+            <div class="flex items-center justify-between pt-2">
+              <span class="font-mono text-body-md text-copper tabular-nums" data-design-text-token="body-md">₹240</span>
+              <div class="flex items-center gap-2.5 bg-surface-muted px-2 py-1 rounded border border-outline-subtle">
+                <button type="button" aria-label="Decrease" class="text-primary"><span class="material-symbols-outlined text-body-md">remove</span></button>
+                <span class="font-mono text-body-sm text-primary tabular-nums">1</span>
+                <button type="button" aria-label="Increase" class="text-primary"><span class="material-symbols-outlined text-body-md">add</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </main>
+    </div>
+
+    <!-- Summary Footer -->
+    <footer class="px-4 py-4 bg-ivory border-t border-outline-subtle flex flex-col gap-3">
+      <div class="flex items-center justify-between text-on-surface-muted">
+        <span class="font-body text-body-md" data-design-text-token="body-md">Total Quantity</span>
+        <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">4 items</span>
+      </div>
+      <div class="flex items-center justify-between">
+        <span class="font-title text-title-md text-primary" data-design-text-token="title-md">Subtotal</span>
+        <span class="font-title text-headline-md text-copper tabular-nums" data-design-text-token="headline-md">₹1,260</span>
+      </div>
+      <a href="../customer-05-order-review/OrderReview.html" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded bg-copper text-on-copper font-label shadow-lg">
+        <span data-design-text-token="label-lg">Place Order</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>

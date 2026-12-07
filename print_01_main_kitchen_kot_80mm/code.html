@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>Print 01 — Main Kitchen KOT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#382018',
+        'on-primary': '#FFF9F0',
+        'dark-chocolate': '#24140F',
+        'on-dark-chocolate': '#FFF9F0',
+        'secondary-brown': '#583024',
+        'on-secondary-brown': '#FFF9F0',
+        'copper': '#A95027',
+        'on-copper': '#FFF9F0',
+        'metallic-copper': '#C87842',
+        'on-metallic-copper': '#24140F',
+        'warm-gold': '#D99555',
+        'on-warm-gold': '#24140F',
+        'light-gold': '#E8B77E',
+        'on-light-gold': '#24140F',
+        'cream': '#F5E9D7',
+        'on-cream': '#24140F',
+        'ivory': '#FFF9F0',
+        'on-ivory': '#24140F',
+        'surface': '#F5E9D7',
+        'on-surface': '#24140F',
+        'surface-card': '#FFF9F0',
+        'on-surface-card': '#24140F',
+        'surface-muted': '#EDE1CF',
+        'on-surface-muted': '#504441',
+        'outline': '#827470',
+        'outline-subtle': '#D0C5B4',
+        'success': '#278653',
+        'on-success': '#FFFEFB',
+        'pending': '#D99B36',
+        'on-pending': '#24140F',
+        'error': '#C84A3A',
+        'on-error': '#FFFBF4',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Bodoni"', 'sans-serif'],
+        'headline': ['"Libre Bodoni"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;family=Geist+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-ivory text-dark-chocolate font-mono p-4">
+  <div class="w-[300px] bg-white text-black border-2 border-dashed border-black p-4 flex flex-col gap-3">
+    <div class="text-center border-b-2 border-black pb-2">
+      <p class="font-bold text-title-md tracking-wider">SKY9 CAFE &amp; BISTRO</p>
+      <p class="font-bold text-headline-sm mt-1 bg-black text-white py-1">MAIN KITCHEN</p>
+    </div>
+
+    <div class="border-b border-dashed border-black pb-2 text-body-md">
+      <div class="flex justify-between font-bold"><span>KOT: KOT-001</span><span>TABLE: 05</span></div>
+      <div class="flex justify-between text-body-sm mt-1"><span>ORDER: ORD-001</span><span>02:15 PM</span></div>
+    </div>
+
+    <div class="flex flex-col gap-2 py-1 border-b border-dashed border-black">
+      <div class="flex justify-between font-bold text-title-md">
+        <span>Pizza (Margherita)</span>
+        <span>× 1</span>
+      </div>
+      <div class="flex justify-between font-bold text-title-md">
+        <span>Pasta (Alfredo)</span>
+        <span>× 1</span>
+      </div>
+    </div>
+
+    <div class="border-b border-dashed border-black pb-2">
+      <p class="font-bold text-body-sm">SPECIAL INSTRUCTIONS:</p>
+      <p class="text-body-md font-bold">Less spicy.</p>
+    </div>
+
+    <p class="text-center text-body-sm">Order Time: 02:15 PM · Captain: Vikram</p>
+  </div>
+
+
+</body></html>
